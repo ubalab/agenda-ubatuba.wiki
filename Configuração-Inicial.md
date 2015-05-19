@@ -83,6 +83,13 @@ Agora o sistema básico já está instalado. Mas antes de começar a customizar 
 ~~~~
 sudo drush -y dis color toolbar shortcut overlay
 sudo drush -y dl ctools views token metatag smtp libraries xmlsitemap pathauto admin mollom google_analytics backup_migrate
-sudo drush -y en ctools views token metatag smtp libraries xmlsitemap pathauto admin mollom google_analytics backup_migrate
+sudo drush -y en ctools views views_ui token metatag libraries xmlsitemap pathauto admin backup_migrate
 sudo drush vset -y user_register 0
 ~~~~
+
+### Configuração inicial dos módulos adicionais
+
+1. Visite a página admin/config/media/file-system para configurar um caminho privativo no sistema de arquivos
+1. Se seu servidor não tem um sendmail configurado, configure o módulo smtp em admin/config/system/smtp. Sugestão de servidor para isso: [Mandrill](https://mandrillapp.com/)
+1. Configure o módulo Backup and Migrate em admin/config/system/backup_migrate. Sugestão: manter as configurações padrão e criar um schedule seguindo as indicações padrão.
+1. 
